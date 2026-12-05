@@ -29,16 +29,8 @@ export default function MimoSaaSLayout({ children }: { children: React.ReactNode
       >
         <div className="mx-auto flex h-32 max-w-6xl items-center justify-between gap-3 px-4 sm:h-36 sm:px-6">
           <Link href="/" className="flex min-w-0 items-center no-underline">
-            <MimoSaaSLogo className="h-auto max-w-full sm:h-28" />
+            <MimoSaaSLogo className="h-24 max-w-full sm:h-28" />
           </Link>
-          <nav aria-label="Account" className="flex shrink-0 items-center gap-2 sm:gap-4">
-            <a href="https://app.mimosaas.app/sign-in" className="whitespace-nowrap px-2 text-sm font-medium hover:underline">
-              Log in
-            </a>
-            <Button asChild size="sm" className="whitespace-nowrap text-white" style={{ background: MIMOSAAS_COLORS.accent }}>
-              <a href="https://app.mimosaas.app/sign-up">Sign up</a>
-            </Button>
-          </nav>
         </div>
       </header>
 
@@ -68,6 +60,15 @@ export default function MimoSaaSLayout({ children }: { children: React.ReactNode
             style={{ borderColor: MIMOSAAS_COLORS.borderSoft, color: MIMOSAAS_COLORS.textSubtle }}
           >
             <p>© {new Date().getFullYear()} mimosaas. Marketing analytics overview for agencies.</p>
+            <nav aria-label="Account" className="flex shrink-0 items-center gap-2 sm:gap-4">
+              <a href="https://app.mimosaas.app/sign-in" className="whitespace-nowrap px-2 text-sm font-medium hover:underline"
+                style={{ color: MIMOSAAS_COLORS.textMain }}>
+                Log in
+              </a>
+              <Button asChild size="sm" className="whitespace-nowrap text-white" style={{ background: MIMOSAAS_COLORS.accent }}>
+                <a href="https://app.mimosaas.app/sign-up">Sign up</a>
+              </Button>
+            </nav>
             <Link href="/privacy" className="font-medium no-underline hover:underline">
               Privacy Policy
             </Link>
