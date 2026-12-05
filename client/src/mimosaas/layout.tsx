@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
 import { MIMOSAAS_COLORS } from "./content";
 import logoSrc from "./assets/logo_fff8f3_bg_orange_fill.jpg";
 import { EarlyAccessButton } from "./early-access";
@@ -26,10 +27,18 @@ export default function MimoSaaSLayout({ children }: { children: React.ReactNode
           background: "rgba(255, 248, 243, 0.92)",
         }}
       >
-        <div className="mx-auto flex h-32 sm:h-36 max-w-6xl items-center px-4 sm:px-6">
-          <Link href="/" className="flex items-center no-underline">
-            <MimoSaaSLogo className="h-24 sm:h-28" />
+        <div className="mx-auto flex h-32 max-w-6xl items-center justify-between gap-3 px-4 sm:h-36 sm:px-6">
+          <Link href="/" className="flex min-w-0 items-center no-underline">
+            <MimoSaaSLogo className="h-auto max-w-full sm:h-28" />
           </Link>
+          <nav aria-label="Account" className="flex shrink-0 items-center gap-2 sm:gap-4">
+            <a href="https://app.mimosaas.app/sign-in" className="whitespace-nowrap px-2 text-sm font-medium hover:underline">
+              Log in
+            </a>
+            <Button asChild size="sm" className="whitespace-nowrap text-white" style={{ background: MIMOSAAS_COLORS.accent }}>
+              <a href="https://app.mimosaas.app/sign-up">Sign up</a>
+            </Button>
+          </nav>
         </div>
       </header>
 
